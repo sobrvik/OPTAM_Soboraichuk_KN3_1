@@ -1,0 +1,14 @@
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/bin/Debug/net9.0/labirint
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/bin/Debug/net9.0/labirint.deps.json
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/bin/Debug/net9.0/labirint.runtimeconfig.json
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/bin/Debug/net9.0/labirint.dll
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/bin/Debug/net9.0/labirint.pdb
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/obj/Debug/net9.0/labirint.GeneratedMSBuildEditorConfig.editorconfig
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/obj/Debug/net9.0/labirint.AssemblyInfoInputs.cache
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/obj/Debug/net9.0/labirint.AssemblyInfo.cs
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/obj/Debug/net9.0/labirint.csproj.CoreCompileInputs.cache
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/obj/Debug/net9.0/labirint.dll
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/obj/Debug/net9.0/refint/labirint.dll
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/obj/Debug/net9.0/labirint.pdb
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/obj/Debug/net9.0/labirint.genruntimeconfig.cache
+/Users/viktorsobr/Documents/RFKIT/Основи програмування та алгоритмічні мови/курсова/labirint/obj/Debug/net9.0/ref/labirint.dll
